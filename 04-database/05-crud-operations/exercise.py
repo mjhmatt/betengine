@@ -1,0 +1,41 @@
+# ============================================================
+# EXERCISE: CRUD Operations
+# ============================================================
+# Write a BetService class following the same pattern as TeamService.
+# This is pseudocode — it will become real code when you wire up the DB.
+# ============================================================
+
+print("EXERCISE: Write a BetService")
+print("=" * 50)
+print()
+print("Create a BetService class with these methods:")
+print()
+print("  1. place_bet(user_id, match_id, prediction, stake, odds)")
+print("     - Create a new Bet object")
+print("     - Set potential_payout = stake * odds")
+print("     - Set status = 'pending'")
+print("     - Add to DB, commit, refresh, return")
+print()
+print("  2. get_by_id(bet_id)")
+print("     - Find bet by ID")
+print("     - Raise 404 if not found")
+print()
+print("  3. list_user_bets(user_id, status_filter=None, offset=0, limit=20)")
+print("     - Get all bets for a user")
+print("     - Optionally filter by status ('pending', 'won', 'lost')")
+print("     - Paginate with offset/limit")
+print()
+print("  4. settle_bet(bet_id, won: bool)")
+print("     - Get the bet")
+print("     - Set status to 'won' or 'lost'")
+print("     - If won: add potential_payout to user's balance")
+print("     - Commit")
+print()
+print("  5. cancel_bet(bet_id)")
+print("     - Get the bet")
+print("     - Check it's still 'pending' (else raise 400)")
+print("     - Refund stake to user's balance")
+print("     - Delete the bet")
+print()
+print("Write this in a file called bet_service.py")
+print("Check solution.py when done!")

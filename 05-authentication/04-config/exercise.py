@@ -1,0 +1,28 @@
+# ============================================================
+# EXERCISE: Config
+# ============================================================
+
+print("EXERCISE: Environment Configuration")
+print("=" * 50)
+print()
+print("1. Create a .env file in your project root with:")
+print("   DATABASE_URL=postgresql+asyncpg://betengine:secret123@localhost:5432/betengine")
+print("   JWT_SECRET_KEY=my-dev-secret-key-12345")
+print("   JWT_EXPIRE_MINUTES=60")
+print("   ENVIRONMENT=development")
+print("   MAX_BET_AMOUNT=10000")
+print("   DEFAULT_BALANCE=1000")
+print()
+print("2. Create config.py with a Settings class that loads all of these")
+print("   Use proper types: str, int, float")
+print("   Add defaults where sensible")
+print()
+print("3. Create a .env.example file (same keys, placeholder values)")
+print("   This IS committed to git so other devs know what to set")
+print()
+print("4. Add .env to your .gitignore")
+print()
+print("5. Import settings in your main.py and print them:")
+print("   from config import settings")
+print("   print(f'Running in {settings.environment} mode')")
+print("   print(f'Max bet: ${settings.max_bet_amount}')")
